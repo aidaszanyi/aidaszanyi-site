@@ -1,9 +1,17 @@
 // Automatikusan generált fájl. A cikkadatokat a data/irasok.json fájlban szerkeszd.
 window.WRITINGS = [
   {
+    "file": "az-en-nezopontom/",
+    "title": "Az én nézőpontom",
+    "description": "Mi történik, amikor nemcsak azt nézzük, mi történt velünk, hanem azt is, hogyan érkeztünk oda?",
+    "category": "Önreflexió",
+    "categoryId": "onismeret",
+    "year": 2026
+  },
+  {
     "file": "a-nok-csodalatra-a-ferfiak-elismeresre-vagynak/",
     "title": "A nők csodálatra, a férfiak elismerésre vágynak?",
-    "description": "Nemrég valaki azt mondta nekem, hogy a nők csodálatot, a férfiak pedig elismerést igényelnek. Vajon valóban másra vágyunk?",
+    "description": "Nemrég valaki azt mondta nekem, hogy a nők csodálatot, a férfiak pedig elismerést igényelnek. Alapvetően szeretem az összes ember, összes nézőpontját, így elgondolkodtatott ez a nézőpont is, és jó szokásomhoz híven, elkezdtem a mélyére ásni.",
     "category": "Önismeret",
     "categoryId": "onismeret",
     "year": 2026
